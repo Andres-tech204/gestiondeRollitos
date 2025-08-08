@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/gestiondeRollitos/static/css/main.ca67ef22.css",
+    "main.js": "/gestiondeRollitos/static/js/main.ce35ed2d.js",
+    "static/js/488.472737cb.chunk.js": "/gestiondeRollitos/static/js/488.472737cb.chunk.js",
+    "index.html": "/gestiondeRollitos/index.html",
+    "main.ca67ef22.css.map": "/gestiondeRollitos/static/css/main.ca67ef22.css.map",
+    "main.ce35ed2d.js.map": "/gestiondeRollitos/static/js/main.ce35ed2d.js.map",
+    "488.472737cb.chunk.js.map": "/gestiondeRollitos/static/js/488.472737cb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ca67ef22.css",
+    "static/js/main.ce35ed2d.js"
+  ]
+}
